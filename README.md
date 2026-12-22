@@ -1,6 +1,11 @@
 <img src="docs/banner.png" alt="Антинейрослоп: подсветка ИИ-штампов в русском тексте">
 
 <p align="center">
+  <a href="https://addons.mozilla.org/firefox/addon/%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%BF/"><img src="https://img.shields.io/badge/Firefox-установить-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Установить в Firefox"></a>
+  <a href="https://github.com/Kochurin/antineuroslop/releases/latest"><img src="https://img.shields.io/badge/Chrome-скачать_zip-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Скачать для Chrome"></a>
+</p>
+
+<p align="center">
   <a href="#установка"><b>Установка</b></a> &nbsp;|&nbsp;
   <a href="#что-ловит"><b>Что ловит</b></a> &nbsp;|&nbsp;
   <a href="#как-устроено"><b>Как устроено</b></a> &nbsp;|&nbsp;
@@ -23,20 +28,15 @@
 
 ## Установка
 
-В каталог дополнений Firefox расширение отправлено и ждёт проверки Mozilla. В Chrome Web Store его пока нет, поэтому в Chrome его ставят из папки
+**Firefox 140 и новее:** [установить из каталога дополнений Mozilla](https://addons.mozilla.org/firefox/addon/%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%BF/)
+
+В Chrome Web Store расширения пока нет, поэтому в Chrome его ставят из папки
 
 **Chrome, Яндекс Браузер, Edge, Opera**
 
-1. Скачайте `antineuroslop-1.1.1.zip` со [страницы релизов](https://github.com/Kochurin/antineuroslop/releases/latest) и распакуйте в отдельную папку
+1. Скачайте `antineuroslop-1.1.2.zip` со [страницы релизов](https://github.com/Kochurin/antineuroslop/releases/latest) и распакуйте в отдельную папку
 2. Откройте `chrome://extensions` и включите «Режим разработчика» в правом верхнем углу
 3. Нажмите «Загрузить распакованное» и выберите папку с файлом `manifest.json`
-
-**Firefox 140 и новее**
-
-1. Откройте `about:debugging#/runtime/this-firefox`
-2. «Загрузить временное дополнение» → выберите скачанный zip или `manifest.json` из папки
-
-Firefox держит такое дополнение до перезапуска браузера
 
 ## Что ловит
 
@@ -109,6 +109,6 @@ MIT
 
 Everything runs locally in the tab. There is no server and no analytics
 
-Install: download the zip from Releases, unzip it, open `chrome://extensions`, enable Developer mode and load the folder unpacked. In Firefox use `about:debugging` → Load Temporary Add-on
+Install: [get it from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%BB%D0%BE%D0%BF/). For Chrome, download the zip from Releases, unzip it, open `chrome://extensions`, enable Developer mode and load the folder unpacked
 
 The rules cover Russian equivalents of patterns such as "it's not X, it's Y", "let's dive in", "it's worth noting", "plays a crucial role", reflexive triplets, em dashes, trailing periods on short lines and uniform sentence rhythm. Each rule has positive and negative test examples in `tests/rules.test.js`
